@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>리버풀 선발 승률 예측</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2214%22 fill=%22%23C8102E%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&display=swap">
+<style>
+/* 팔레트: 안필드 레드 #C8102E, 잔디 #1E4A38, 분필선 #DCE6DF, 트로피 골드 #B8932F, 잉크 #14211B */
+:root{
+  --red:#C8102E; --red-d:#9E0C24; --pitch:#1E4A38; --pitch-2:#245640; --chalk:#DCE6DF;
+  --gold:#B8932F; --ink:#14211B; --muted:#5D6B63; --bg:#EDF1EE; --panel:#FFFFFF; --line:#D3DBD5;
+  --num:"Barlow Condensed",sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Pretendard Variable",Pretendard,system-ui,sans-serif;background:var(--bg);color:var(--ink);font-size:15px;line-height:1.5}
+button,select,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wrap{max-width:1180px;margin:0 auto;padding:28px 20px 48px}
+
+header{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+h1{margin:0;font-size:26px;letter-spacing:-.02em}
+.sub{margin:4px 0 0;color:var(--muted);font-size:14px}
+
+/* 승률 띠: 이 화면에서 가장 크게 보이는 곳 */
+.verdict{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:20px 24px;display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:center;margin-bottom:18px}
+.prob{font-family:var(--num);font-weight:700;font-size:92px;line-height:.85;color:var(--red);letter-spacing:-.01em;min-width:3.2ch}
+.prob small{font-size:44px}
+.prob-label{font-size:14px;color:var(--muted);margin-bottom:6px}
+.bar{height:12px;border-radius:6px;background:var(--line);overflow:hidden;margin:10px 0 8px}
+.bar i{display:block;height:100%;background:var(--red);transition:width .45s ease}
+.matchline{font-size:17px;font-weight:600}
+.matchline .vs{color:var(--muted);font-weight:400;margin:0 6px}
+.note{font-size:13px;color:var(--muted)}
+.controls{display:flex;flex-direction:column;gap:10px;min-width:240px}
+.controls label{font-size:13px;color:var(--muted)}
+select{width:100%;padding:9px 10px;border:1px solid var(--line);border-radius:4px;background:#fff}
+.venue{display:flex;border:1px solid var(--line);border-radius:4px;overflow:hidden}
+.venue button{flex:1;border:0;background:#fff;padding:8px;cursor:pointer}
+.venue button[aria-pressed="true"]{background:var(--ink);color:#fff}
+
+.grid{display:grid;grid-template-columns:1.35fr 1fr;gap:18px;align-items:start}
+.grid>*,.verdict>*{min-width:0}
+
+/* 경기장 */
+.pitch{background:var(--pitch);border-radius:6px;padding:18px 14px 22px;position:relative;overflow:hidden}
+.pitch::before{content:"";position:absolute;inset:12px;border:2px solid rgba(220,230,223,.35);border-radius:3px;pointer-events:none}
+.pitch::after{content:"";position:absolute;left:50%;top:12px;width:120px;height:56px;margin-left:-60px;border:2px solid rgba(220,230,223,.35);border-top:0;pointer-events:none}
+.pitch-head{position:relative;z-index:1;display:flex;justify-content:space-between;align-items:baseline;color:var(--chalk);padding:4px 10px 12px}
+.pitch-head b{font-size:16px}
+.value{font-family:var(--num);font-size:34px;font-weight:600;color:#fff;line-height:1}
+.value .delta{font-size:20px;margin-left:6px}
+.delta.up{color:#8FE0A9}.delta.down{color:#FFB3BE}
+.value-label{font-size:12px;color:var(--chalk);opacity:.8;text-align:right}
+.rows{position:relative;z-index:1;display:flex;flex-direction:column-reverse;gap:14px}
+.row{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
+.card{width:118px;background:rgba(255,255,255,.96);border:2px solid transparent;border-radius:5px;padding:7px 8px 8px;text-align:center;cursor:pointer;transition:border-color .15s}
+.card:hover{border-color:var(--gold)}
+.card[aria-pressed="true"]{border-color:var(--red);box-shadow:0 0 0 3px rgba(200,16,46,.25)}
+.card.changed{background:#FFF6E0}
+.card .slot{font-size:11px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.card .nm{font-weight:700;font-size:13.5px;line-height:1.25;margin:2px 0 3px;min-height:2.5em;display:flex;align-items:center;justify-content:center}
+.card .mv{font-family:var(--num);font-size:19px;font-weight:600;color:var(--red-d)}
+
+/* 오른쪽: 교체 패널 */
+.side{display:flex;flex-direction:column;gap:18px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:16px 18px}
+.panel h2{font-size:16px;margin:0 0 4px}
+.panel p{margin:0 0 12px;color:var(--muted);font-size:13.5px}
+.search{display:flex;gap:8px;margin-bottom:10px}
+.search input{flex:1;padding:8px 10px;border:1px solid var(--line);border-radius:4px}
+.chk{font-size:13px;color:var(--muted);display:flex;align-items:center;gap:6px;white-space:nowrap}
+ul.list{list-style:none;margin:0;padding:0;max-height:360px;overflow:auto;border-top:1px solid var(--line)}
+ul.list li{border-bottom:1px solid var(--line)}
+ul.list button{width:100%;display:grid;grid-template-columns:1fr auto;gap:2px 10px;text-align:left;background:none;border:0;padding:8px 4px;cursor:pointer}
+ul.list button:hover:not(:disabled){background:#F4F7F5}
+ul.list button:disabled{opacity:.4;cursor:not-allowed}
+ul.list .nm{font-weight:600}
+ul.list .meta{font-size:12px;color:var(--muted);grid-column:1}
+ul.list .mv{grid-row:1/3;grid-column:2;align-self:center;font-family:var(--num);font-size:20px;font-weight:600}
+.empty{color:var(--muted);font-size:14px;padding:18px 4px}
+
+.changes{margin:0;padding:0;list-style:none;font-size:14px}
+.changes li{display:flex;justify-content:space-between;gap:8px;padding:5px 0;border-bottom:1px dashed var(--line)}
+.changes .d{font-family:var(--num);font-size:17px;font-weight:600}
+.reset{margin-top:10px;border:1px solid var(--line);background:#fff;border-radius:4px;padding:7px 12px;cursor:pointer}
+.opp-xi{font-size:13px;color:var(--muted);margin:6px 0 0}
+
+footer{margin-top:28px;font-size:12.5px;color:var(--muted);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+@media (max-width:900px){
+  .verdict{grid-template-columns:1fr;gap:14px}
+  .controls{min-width:0}
+  .prob{font-size:76px}
+  .grid{grid-template-columns:1fr}
+  .row{gap:6px}
+  .card{width:calc(25% - 5px);min-width:0;padding:6px 3px}
+  .pitch{padding:14px 10px 18px}
+  .pitch::after{display:none}
+  .pitch-head{flex-direction:column;align-items:flex-start;gap:8px}
+  .pitch-head .value-label{text-align:left}
+  .card .nm{font-size:12px}
+  .card .mv{font-size:16px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>리버풀 선발 승률 예측</h1>
+      <p class="sub">선발 11명의 시장가치로 팀 전력을 계산하고, 로지스틱 회귀로 경기 승률을 예측합니다.</p>
+    </div>
+  </header>
+
+  <section class="verdict" aria-live="polite">
+    <div>
+      <div class="prob-label" id="probLabel">리버풀 승리 확률</div>
+      <div class="prob" id="prob">–</div>
+    </div>
+    <div>
+      <div class="matchline" id="matchline">불러오는 중</div>
+      <div class="bar"><i id="bar" style="width:0"></i></div>
+      <div class="note" id="gapNote"></div>
+    </div>
+    <div class="controls">
+      <div>
+        <label for="opp">상대팀</label>
+        <select id="opp"></select>
+      </div>
+      <div class="venue" role="group" aria-label="경기 장소">
+        <button id="vHome" aria-pressed="true">리버풀 홈</button>
+        <button id="vAway" aria-pressed="false">리버풀 원정</button>
+      </div>
+    </div>
+  </section>
+
+  <div class="grid">
+    <section class="pitch" aria-label="리버풀 선발 11명">
+      <div class="pitch-head">
+        <div><b>리버풀 선발 11명</b><div class="value-label" style="text-align:left" id="lastGame"></div></div>
+        <div>
+          <div class="value" id="value">–</div>
+          <div class="value-label">선발 시장가치 합계 (백만 유로)</div>
+        </div>
+      </div>
+      <div class="rows" id="rows"></div>
+    </section>
+
+    <div class="side">
+      <section class="panel">
+        <h2 id="pickTitle">바꿀 선수를 고르세요</h2>
+        <p id="pickHelp">경기장에서 선수를 누르면 같은 포지션의 선수 목록이 나옵니다.</p>
+        <div class="search">
+          <input id="q" type="search" placeholder="선수 이름 검색 (영문)" aria-label="선수 이름 검색" disabled>
+          <label class="chk"><input type="checkbox" id="allPos" disabled> 모든 포지션</label>
+        </div>
+        <ul class="list" id="list"><li class="empty">선수를 먼저 고르세요.</li></ul>
+      </section>
+
+      <section class="panel">
+        <h2>바꾼 선수</h2>
+        <ul class="changes" id="changes"><li class="note">아직 바꾼 선수가 없습니다.</li></ul>
+        <button class="reset" id="reset">원래 선발로 되돌리기</button>
+        <p class="opp-xi" id="oppInfo"></p>
+      </section>
+    </div>
+  </div>
+
+  <footer>
+    <span id="modelInfo"></span>
+    <span>데이터: 2021~2026 유럽 5대 리그 경기, 시장가치 단위 백만 유로</span>
+  </footer>
+</div>
+
+<script>
+const LFC = 31;
+const ROW = {  // 경기에서 맡은 자리 → 경기장 줄 (0 = 골키퍼)
+  "Goalkeeper":0, "Centre-Back":1, "Right-Back":1, "Left-Back":1, "Sweeper":1,
+  "Defensive Midfield":2, "Central Midfield":2,
+  "Attacking Midfield":3, "Left Midfield":3, "Right Midfield":3,
+  "Left Winger":4, "Right Winger":4, "Centre-Forward":4, "Second Striker":4
+};
+const SIDE = s => s.startsWith("Left") ? 0 : s.startsWith("Right") ? 2 : 1;
+const KO = {"Goalkeeper":"골키퍼","Defender":"수비","Midfield":"미드필더","Attack":"공격"};
+
+let lfc, opp, original = [], current = [], venue = "home", picked = null;
+
+const $ = id => document.getElementById(id);
+const fmt = v => v == null ? "–" : (Math.round(v * 10) / 10).toLocaleString();
+const api = (url, opt) => fetch(url, opt).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
+
+async function start() {
+  const [info, teams] = await Promise.all([api("/api/info"), api("/api/teams")]);
+  $("modelInfo").textContent =
+    `모델: 로지스틱 회귀 (학습 ${info.model.train_games.toLocaleString()}경기, 테스트 정확도 ${(info.model.test_acc * 100).toFixed(1)}%) · 선수 데이터 ${info.data_source === "supabase" ? "Supabase" : "CSV 파일"}`;
+  const byLeague = {};
+  teams.filter(t => t.club_id !== LFC).forEach(t => (byLeague[t.league] ??= []).push(t));
+  const NAMES = {GB1:"잉글랜드", ES1:"스페인", IT1:"이탈리아", L1:"독일", FR1:"프랑스"};
+  $("opp").innerHTML = Object.keys(byLeague).map(lg =>
+    `<optgroup label="${NAMES[lg] || lg}">${byLeague[lg].map(t => `<option value="${t.club_id}">${t.name}</option>`).join("")}</optgroup>`
+  ).join("");
+  $("opp").value = 281;  // 맨시티
+
+  lfc = await api(`/api/team/${LFC}`);
+  original = lfc.xi.map(p => ({...p}));
+  current = lfc.xi.map(p => ({...p}));
+  $("lastGame").textContent = `${lfc.date} 경기 선발 기준`;
+  await loadOpp();
+}
+
+async function loadOpp() {
+  opp = await api(`/api/team/${$("opp").value}`);
+  $("oppInfo").textContent = `${opp.name} 선발은 ${opp.date} 경기 기준입니다 (평균 전력 ${fmt(opp.power)}, 합계 ${fmt(opp.value)}).`;
+  await update();
+}
+
+async function update() {
+  drawPitch();
+  drawChanges();
+  const mine = current.map(p => p.player_id), theirs = opp.xi.map(p => p.player_id);
+  const home = venue === "home";
+  const r = await api("/api/predict", {
+    method: "POST", headers: {"Content-Type": "application/json"},
+    body: JSON.stringify({home_ids: home ? mine : theirs, away_ids: home ? theirs : mine})
+  });
+  const p = home ? r.home_win : 1 - r.home_win;
+  $("prob").innerHTML = `${Math.round(p * 100)}<small>%</small>`;
+  $("bar").style.width = `${p * 100}%`;
+  $("probLabel").textContent = home ? "리버풀 승리 확률" : "리버풀이 지지 않을 확률";
+  const myPower = home ? r.home_power : r.away_power, otherPower = home ? r.away_power : r.home_power;
+  $("matchline").innerHTML = home
+    ? `리버풀 <span class="vs">홈</span> vs <span class="vs">원정</span> ${opp.name}`
+    : `${opp.name} <span class="vs">홈</span> vs <span class="vs">원정</span> 리버풀`;
+  $("gapNote").textContent = home
+    ? `평균 전력 리버풀 ${fmt(myPower)} : ${opp.name} ${fmt(otherPower)} (차이 ${r.gap > 0 ? "+" : ""}${fmt(r.gap)})`
+    : `모델은 홈팀 승리만 예측하므로, 1 − (${opp.name} 홈 승리 ${Math.round(r.home_win * 100)}%)로 계산합니다. 무승부가 포함됩니다.`;
+}
+
+function drawPitch() {
+  const rows = [[], [], [], [], []];
+  current.forEach((p, i) => rows[ROW[p.slot] ?? 2].push({...p, i}));
+  $("rows").innerHTML = rows.filter(r => r.length).map(r =>
+    `<div class="row">${r.sort((a, b) => SIDE(a.slot) - SIDE(b.slot)).map(p => {
+      const changed = p.player_id !== original[p.i].player_id;
+      return `<button class="card${changed ? " changed" : ""}" data-i="${p.i}" aria-pressed="${picked === p.i}">
+        <div class="slot">${p.slot}</div><div class="nm">${p.name}</div><div class="mv">${fmt(p.market_value_m)}</div></button>`;
+    }).join("")}</div>`
+  ).join("");
+  const total = current.reduce((s, p) => s + (p.market_value_m || 0), 0);
+  const base = original.reduce((s, p) => s + (p.market_value_m || 0), 0);
+  const d = total - base;
+  $("value").innerHTML = `${fmt(total)}${d ? `<span class="delta ${d > 0 ? "up" : "down"}">${d > 0 ? "+" : ""}${fmt(d)}</span>` : ""}`;
+  document.querySelectorAll(".card").forEach(b => b.onclick = () => pick(+b.dataset.i));
+}
+
+function drawChanges() {
+  const ch = current.map((p, i) => ({p, o: original[i]})).filter(x => x.p.player_id !== x.o.player_id);
+  $("changes").innerHTML = ch.length ? ch.map(({p, o}) => {
+    const d = (p.market_value_m || 0) - (o.market_value_m || 0);
+    return `<li><span>${o.name} → <b>${p.name}</b></span><span class="d" style="color:${d >= 0 ? "#2C7A4B" : "var(--red)"}">${d >= 0 ? "+" : ""}${fmt(d)}</span></li>`;
+  }).join("") : `<li class="note">아직 바꾼 선수가 없습니다.</li>`;
+}
+
+async function pick(i) {
+  picked = i;
+  drawPitch();
+  const p = current[i];
+  $("pickTitle").textContent = `${p.name} 자리에 넣을 선수`;
+  $("pickHelp").textContent = $("allPos").checked
+    ? "모든 포지션의 선수를 시장가치 높은 순으로 보여 줍니다."
+    : `${KO[original[i].position] || "같은"} 포지션 선수를 시장가치 높은 순으로 보여 줍니다.`;
+  $("q").disabled = $("allPos").disabled = false;
+  await search();
+}
+
+async function search() {
+  if (picked == null) return;
+  const pos = $("allPos").checked ? "" : original[picked].position;
+  const rows = await api(`/api/players?position=${encodeURIComponent(pos)}&q=${encodeURIComponent($("q").value.trim())}`);
+  const inXI = new Set(current.map(p => p.player_id));
+  $("list").innerHTML = rows.length ? rows.map(r =>
+    `<li><button data-id="${r.player_id}" ${inXI.has(r.player_id) ? "disabled" : ""}>
+      <span class="nm">${r.name}</span><span class="mv">${fmt(r.market_value_m)}</span>
+      <span class="meta">${r.club || "소속 없음"} · ${r.sub_position || KO[r.position] || ""}${r.age ? ` · ${Math.floor(r.age)}세` : ""}</span></button></li>`
+  ).join("") : `<li class="empty">조건에 맞는 선수가 없습니다. 이름 철자를 확인하거나 모든 포지션을 켜 보세요.</li>`;
+  document.querySelectorAll("#list button").forEach(b => b.onclick = () => {
+    const r = rows.find(x => x.player_id === +b.dataset.id);
+    current[picked] = {...current[picked], player_id: r.player_id, name: r.name, position: r.position, market_value_m: r.market_value_m};
+    search();
+    update();
+  });
+}
+
+let timer;
+$("q").oninput = () => { clearTimeout(timer); timer = setTimeout(search, 250); };
+$("allPos").onchange = () => picked != null && pick(picked);
+$("opp").onchange = loadOpp;
+$("vHome").onclick = () => { venue = "home"; $("vHome").ariaPressed = "true"; $("vAway").ariaPressed = "false"; update(); };
+$("vAway").onclick = () => { venue = "away"; $("vAway").ariaPressed = "true"; $("vHome").ariaPressed = "false"; update(); };
+$("reset").onclick = () => { current = original.map(p => ({...p})); update(); if (picked != null) search(); };
+
+start().catch(e => { $("matchline").textContent = "데이터를 불러오지 못했습니다. 서버가 켜져 있는지 확인하세요."; console.error(e); });
+</script>
+</body>
+</html>

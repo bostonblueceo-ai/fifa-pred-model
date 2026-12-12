@@ -1,0 +1,8 @@
+{
+  "coef": 0.06172897143983297,
+  "intercept": -0.2790597726661278,
+  "train_acc": 0.651,
+  "test_acc": 0.668,
+  "train_games": 5401,
+  "test_games": 3502
+}

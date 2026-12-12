@@ -1,0 +1,5090 @@
+[
+ {
+  "club_id": 3,
+  "name": "1.FC Köln",
+  "league": "L1",
+  "game_id": 4634549,
+  "date": "2026-05-16",
+  "xi": [
+   {
+    "player_id": 116088,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 160929,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 322517,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 340166,
+    "position": "Left Midfield"
+   },
+   {
+    "player_id": 407098,
+    "position": "Right Midfield"
+   },
+   {
+    "player_id": 592387,
+    "position": "Right-Back"
+   },
+   {
+    "player_id": 597000,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 615350,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 623773,
+    "position": "Left-Back"
+   },
+   {
+    "player_id": 942497,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 1168219,
+    "position": "Centre-Forward"
+   }
+  ]
+ },
+ {
+  "club_id": 5,
+  "name": "AC Milan",
+  "league": "IT1",
+  "game_id": 4621093,
+  "date": "2026-05-24",
+  "xi": [
+   {
+    "player_id": 182906,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 182913,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 303254,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 323167,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 344381,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 381950,
+    "position": "Right Midfield"
+   },
+   {
+    "player_id": 552955,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 569598,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 574671,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 608172,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 887638,
+    "position": "Left Midfield"
+   }
+  ]
+ },
+ {
+  "club_id": 11,
+  "name": "Arsenal FC",
+  "league": "GB1",
+  "game_id": 4626170,
+  "date": "2026-05-24",
+  "xi": [
+   {
+    "player_id": 148367,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 192279,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 363205,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 423440,
+    "position": "Right-Back"
+   },
+   {
+    "player_id": 502821,
+    "position": "Left-Back"
+   },
+   {
+    "player_id": 503987,
+    "position": "Right Winger"
+   },
+   {
+    "player_id": 646750,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 655488,
+    "position": "Left Winger"
+   },
+   {
+    "player_id": 659813,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 890721,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 1187629,
+    "position": "Attacking Midfield"
+   }
+  ]
+ },
+ {
+  "club_id": 12,
+  "name": "Associazione Sportiva Roma",
+  "league": "IT1",
+  "game_id": 4621097,
+  "date": "2026-05-24",
+  "xi": [
+   {
+    "player_id": 199248,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 206050,
+    "position": "Attacking Midfield"
+   },
+   {
+    "player_id": 251075,
+    "position": "Right Midfield"
+   },
+   {
+    "player_id": 256448,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 281769,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 326029,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 338670,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 557407,
+    "position": "Left Midfield"
+   },
+   {
+    "player_id": 668951,
+    "position": "Attacking Midfield"
+   },
+   {
+    "player_id": 701819,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 813137,
+    "position": "Central Midfield"
+   }
+  ]
+ },
+ {
+  "club_id": 13,
+  "name": "Atlético de Madrid",
+  "league": "ES1",
+  "game_id": 4645986,
+  "date": "2026-05-24",
+  "xi": [
+   {
+    "player_id": 74229,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 125781,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 182904,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 242359,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 282411,
+    "position": "Right-Back"
+   },
+   {
+    "player_id": 404418,
+    "position": "Left-Back"
+   },
+   {
+    "player_id": 406040,
+    "position": "Left Winger"
+   },
+   {
+    "player_id": 548111,
+    "position": "Attacking Midfield"
+   },
+   {
+    "player_id": 742201,
+    "position": "Right Winger"
+   },
+   {
+    "player_id": 844637,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 889435,
+    "position": "Central Midfield"
+   }
+  ]
+ },
+ {
+  "club_id": 15,
+  "name": "Bayer 04 Leverkusen",
+  "league": "L1",
+  "game_id": 4634550,
+  "date": "2026-05-16",
+  "xi": [
+   {
+    "player_id": 125714,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 159088,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 193082,
+    "position": "Left Midfield"
+   },
+   {
+    "player_id": 242086,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 261504,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 401578,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 467437,
+    "position": "Attacking Midfield"
+   },
+   {
+    "player_id": 564545,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 632349,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 905011,
+    "position": "Attacking Midfield"
+   },
+   {
+    "player_id": 1058514,
+    "position": "Right Midfield"
+   }
+  ]
+ },
+ {
+  "club_id": 16,
+  "name": "Borussia Dortmund",
+  "league": "L1",
+  "game_id": 4634553,
+  "date": "2026-05-16",
+  "xi": [
+   {
+    "player_id": 193004,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 257814,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 270541,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 370789,
+    "position": "Right Midfield"
+   },
+   {
+    "player_id": 388198,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 406640,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 578392,
+    "position": "Second Striker"
+   },
+   {
+    "player_id": 579287,
+    "position": "Left Midfield"
+   },
+   {
+    "player_id": 796297,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 1058359,
+    "position": "Attacking Midfield"
+   },
+   {
+    "player_id": 1074990,
+    "position": "Centre-Back"
+   }
+  ]
+ },
+ {
+  "club_id": 18,
+  "name": "Borussia Mönchengladbach",
+  "league": "L1",
+  "game_id": 4634554,
+  "date": "2026-05-16",
+  "xi": [
+   {
+    "player_id": 106872,
+    "position": "Attacking Midfield"
+   },
+   {
+    "player_id": 192635,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 203123,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 284270,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 335209,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 388409,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 405670,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 504153,
+    "position": "Right-Back"
+   },
+   {
+    "player_id": 667251,
+    "position": "Right Winger"
+   },
+   {
+    "player_id": 787151,
+    "position": "Left-Back"
+   },
+   {
+    "player_id": 1070979,
+    "position": "Left Winger"
+   }
+  ]
+ },
+ {
+  "club_id": 24,
+  "name": "Eintracht Frankfurt",
+  "league": "L1",
+  "game_id": 4634551,
+  "date": "2026-05-16",
+  "xi": [
+   {
+    "player_id": 74842,
+    "position": "Attacking Midfield"
+   },
+   {
+    "player_id": 196813,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 290587,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 328784,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 358504,
+    "position": "Right Winger"
+   },
+   {
+    "player_id": 369684,
+    "position": "Right-Back"
+   },
+   {
+    "player_id": 585959,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 635645,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 691892,
+    "position": "Left-Back"
+   },
+   {
+    "player_id": 816585,
+    "position": "Attacking Midfield"
+   },
+   {
+    "player_id": 939964,
+    "position": "Left Winger"
+   }
+  ]
+ },
+ {
+  "club_id": 27,
+  "name": "Bayern Munich",
+  "league": "L1",
+  "game_id": 4634549,
+  "date": "2026-05-16",
+  "xi": [
+   {
+    "player_id": 17259,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 132098,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 153084,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 161056,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 196357,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 223967,
+    "position": "Right-Back"
+   },
+   {
+    "player_id": 344695,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 480692,
+    "position": "Left Winger"
+   },
+   {
+    "player_id": 580195,
+    "position": "Attacking Midfield"
+   },
+   {
+    "player_id": 822959,
+    "position": "Left-Back"
+   },
+   {
+    "player_id": 1075147,
+    "position": "Right Winger"
+   }
+  ]
+ },
+ {
+  "club_id": 29,
+  "name": "Everton FC",
+  "league": "GB1",
+  "game_id": 4626176,
+  "date": "2026-05-24",
+  "xi": [
+   {
+    "player_id": 118534,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 130164,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 173504,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 404842,
+    "position": "Left-Back"
+   },
+   {
+    "player_id": 475188,
+    "position": "Left Midfield"
+   },
+   {
+    "player_id": 505219,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 608832,
+    "position": "Right Midfield"
+   },
+   {
+    "player_id": 623570,
+    "position": "Attacking Midfield"
+   },
+   {
+    "player_id": 696589,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 711544,
+    "position": "Right-Back"
+   },
+   {
+    "player_id": 937941,
+    "position": "Centre-Forward"
+   }
+  ]
+ },
+ {
+  "club_id": 31,
+  "name": "Liverpool FC",
+  "league": "GB1",
+  "game_id": 4626172,
+  "date": "2026-05-24",
+  "xi": [
+   {
+    "player_id": 105470,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 139208,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 148455,
+    "position": "Right Winger"
+   },
+   {
+    "player_id": 234803,
+    "position": "Left-Back"
+   },
+   {
+    "player_id": 357119,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 433188,
+    "position": "Right-Back"
+   },
+   {
+    "player_id": 434675,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 451276,
+    "position": "Attacking Midfield"
+   },
+   {
+    "player_id": 478573,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 534033,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 1108466,
+    "position": "Left Winger"
+   }
+  ]
+ },
+ {
+  "club_id": 35,
+  "name": "FC St. Pauli",
+  "league": "L1",
+  "game_id": 4634556,
+  "date": "2026-05-16",
+  "xi": [
+   {
+    "player_id": 154147,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 192557,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 236966,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 248454,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 377729,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 522223,
+    "position": "Attacking Midfield"
+   },
+   {
+    "player_id": 599733,
+    "position": "Right Midfield"
+   },
+   {
+    "player_id": 605265,
+    "position": "Left Midfield"
+   },
+   {
+    "player_id": 610795,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 697277,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 704155,
+    "position": "Centre-Forward"
+   }
+  ]
+ },
+ {
+  "club_id": 39,
+  "name": "1.FSV Mainz 05",
+  "league": "L1",
+  "game_id": 4634557,
+  "date": "2026-05-16",
+  "xi": [
+   {
+    "player_id": 90317,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 118847,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 127573,
+    "position": "Left Midfield"
+   },
+   {
+    "player_id": 168989,
+    "position": "Right Midfield"
+   },
+   {
+    "player_id": 188888,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 223974,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 232454,
+    "position": "Attacking Midfield"
+   },
+   {
+    "player_id": 288340,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 503160,
+    "position": "Attacking Midfield"
+   },
+   {
+    "player_id": 643574,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 1073748,
+    "position": "Centre-Back"
+   }
+  ]
+ },
+ {
+  "club_id": 41,
+  "name": "Hamburger SV",
+  "league": "L1",
+  "game_id": 4634550,
+  "date": "2026-05-16",
+  "xi": [
+   {
+    "player_id": 227110,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 381967,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 503866,
+    "position": "Left Midfield"
+   },
+   {
+    "player_id": 537598,
+    "position": "Attacking Midfield"
+   },
+   {
+    "player_id": 549378,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 592534,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 649672,
+    "position": "Right Midfield"
+   },
+   {
+    "player_id": 694507,
+    "position": "Attacking Midfield"
+   },
+   {
+    "player_id": 711996,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 892160,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 1058520,
+    "position": "Centre-Forward"
+   }
+  ]
+ },
+ {
+  "club_id": 46,
+  "name": "Inter Milan",
+  "league": "IT1",
+  "game_id": 4621088,
+  "date": "2026-05-23",
+  "xi": [
+   {
+    "player_id": 111196,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 181136,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 198116,
+    "position": "Left Midfield"
+   },
+   {
+    "player_id": 255942,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 388516,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 406625,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 441986,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 585982,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 668207,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 711976,
+    "position": "Right Midfield"
+   },
+   {
+    "player_id": 930781,
+    "position": "Centre-Forward"
+   }
+  ]
+ },
+ {
+  "club_id": 60,
+  "name": "SC Freiburg",
+  "league": "L1",
+  "game_id": 4634552,
+  "date": "2026-05-16",
+  "xi": [
+   {
+    "player_id": 55099,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 124502,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 190284,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 225657,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 335993,
+    "position": "Right-Back"
+   },
+   {
+    "player_id": 342967,
+    "position": "Right Winger"
+   },
+   {
+    "player_id": 526845,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 605268,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 815078,
+    "position": "Left-Back"
+   },
+   {
+    "player_id": 820957,
+    "position": "Left Winger"
+   },
+   {
+    "player_id": 927353,
+    "position": "Second Striker"
+   }
+  ]
+ },
+ {
+  "club_id": 79,
+  "name": "VfB Stuttgart",
+  "league": "L1",
+  "game_id": 4634551,
+  "date": "2026-05-16",
+  "xi": [
+   {
+    "player_id": 195778,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 272278,
+    "position": "Left Midfield"
+   },
+   {
+    "player_id": 282660,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 303219,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 335457,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 339314,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 400546,
+    "position": "Attacking Midfield"
+   },
+   {
+    "player_id": 436064,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 443710,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 518505,
+    "position": "Right Midfield"
+   },
+   {
+    "player_id": 948279,
+    "position": "Defensive Midfield"
+   }
+  ]
+ },
+ {
+  "club_id": 82,
+  "name": "VfL Wolfsburg",
+  "league": "L1",
+  "game_id": 4634556,
+  "date": "2026-05-16",
+  "xi": [
+   {
+    "player_id": 69633,
+    "position": "Attacking Midfield"
+   },
+   {
+    "player_id": 239962,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 342405,
+    "position": "Attacking Midfield"
+   },
+   {
+    "player_id": 346551,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 369674,
+    "position": "Left Midfield"
+   },
+   {
+    "player_id": 663581,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 669380,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 819636,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 881297,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 919515,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 951579,
+    "position": "Right Midfield"
+   }
+  ]
+ },
+ {
+  "club_id": 86,
+  "name": "SV Werder Bremen",
+  "league": "L1",
+  "game_id": 4634553,
+  "date": "2026-05-16",
+  "xi": [
+   {
+    "player_id": 289835,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 334221,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 338668,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 346853,
+    "position": "Left Midfield"
+   },
+   {
+    "player_id": 449592,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 449597,
+    "position": "Right-Back"
+   },
+   {
+    "player_id": 596153,
+    "position": "Right Winger"
+   },
+   {
+    "player_id": 620295,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 621802,
+    "position": "Left-Back"
+   },
+   {
+    "player_id": 1042472,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 1084638,
+    "position": "Centre-Back"
+   }
+  ]
+ },
+ {
+  "club_id": 89,
+  "name": "1.FC Union Berlin",
+  "league": "L1",
+  "game_id": 4634555,
+  "date": "2026-05-16",
+  "xi": [
+   {
+    "player_id": 75921,
+    "position": "Right-Back"
+   },
+   {
+    "player_id": 161057,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 341317,
+    "position": "Right Winger"
+   },
+   {
+    "player_id": 357156,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 387047,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 454863,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 519872,
+    "position": "Left Winger"
+   },
+   {
+    "player_id": 583699,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 692737,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 798043,
+    "position": "Left-Back"
+   },
+   {
+    "player_id": 1035765,
+    "position": "Attacking Midfield"
+   }
+  ]
+ },
+ {
+  "club_id": 130,
+  "name": "Parma Calcio 1913",
+  "league": "IT1",
+  "game_id": 4621095,
+  "date": "2026-05-24",
+  "xi": [
+   {
+    "player_id": 430280,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 445126,
+    "position": "Left Midfield"
+   },
+   {
+    "player_id": 528181,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 625202,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 707844,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 856530,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 867137,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 932187,
+    "position": "Right Midfield"
+   },
+   {
+    "player_id": 991459,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 1043646,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 1159864,
+    "position": "Centre-Back"
+   }
+  ]
+ },
+ {
+  "club_id": 131,
+  "name": "FC Barcelona",
+  "league": "ES1",
+  "game_id": 4645987,
+  "date": "2026-05-23",
+  "xi": [
+   {
+    "player_id": 38253,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 44058,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 258923,
+    "position": "Left Winger"
+   },
+   {
+    "player_id": 293385,
+    "position": "Attacking Midfield"
+   },
+   {
+    "player_id": 398184,
+    "position": "Right Winger"
+   },
+   {
+    "player_id": 466794,
+    "position": "Right-Back"
+   },
+   {
+    "player_id": 480267,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 636688,
+    "position": "Left-Back"
+   },
+   {
+    "player_id": 646740,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 705395,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 1018920,
+    "position": "Defensive Midfield"
+   }
+  ]
+ },
+ {
+  "club_id": 148,
+  "name": "Tottenham Hotspur",
+  "league": "GB1",
+  "game_id": 4626176,
+  "date": "2026-05-24",
+  "xi": [
+   {
+    "player_id": 257455,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 263236,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 354362,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 378710,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 483348,
+    "position": "Right Midfield"
+   },
+   {
+    "player_id": 488362,
+    "position": "Attacking Midfield"
+   },
+   {
+    "player_id": 553875,
+    "position": "Right-Back"
+   },
+   {
+    "player_id": 556385,
+    "position": "Left-Back"
+   },
+   {
+    "player_id": 557459,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 725912,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 801734,
+    "position": "Left Midfield"
+   }
+  ]
+ },
+ {
+  "club_id": 150,
+  "name": "Real Betis Balompié",
+  "league": "ES1",
+  "game_id": 4645980,
+  "date": "2026-05-23",
+  "xi": [
+   {
+    "player_id": 71271,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 85288,
+    "position": "Attacking Midfield"
+   },
+   {
+    "player_id": 86784,
+    "position": "Left-Back"
+   },
+   {
+    "player_id": 191217,
+    "position": "Right-Back"
+   },
+   {
+    "player_id": 246291,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 336869,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 357885,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 459463,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 602105,
+    "position": "Right Winger"
+   },
+   {
+    "player_id": 724520,
+    "position": "Left Winger"
+   },
+   {
+    "player_id": 735568,
+    "position": "Centre-Back"
+   }
+  ]
+ },
+ {
+  "club_id": 162,
+  "name": "AS Monaco",
+  "league": "FR1",
+  "game_id": 4635310,
+  "date": "2026-05-17",
+  "xi": [
+   {
+    "player_id": 48015,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 228948,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 292808,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 334526,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 364245,
+    "position": "Right-Back"
+   },
+   {
+    "player_id": 466810,
+    "position": "Attacking Midfield"
+   },
+   {
+    "player_id": 503770,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 658536,
+    "position": "Left Winger"
+   },
+   {
+    "player_id": 745200,
+    "position": "Right Winger"
+   },
+   {
+    "player_id": 918969,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 1005240,
+    "position": "Left-Back"
+   }
+  ]
+ },
+ {
+  "club_id": 167,
+  "name": "FC Augsburg",
+  "league": "L1",
+  "game_id": 4634555,
+  "date": "2026-05-16",
+  "xi": [
+   {
+    "player_id": 106405,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 120205,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 193900,
+    "position": "Right Midfield"
+   },
+   {
+    "player_id": 251299,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 264960,
+    "position": "Left Midfield"
+   },
+   {
+    "player_id": 342039,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 382478,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 507341,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 569383,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 654234,
+    "position": "Attacking Midfield"
+   },
+   {
+    "player_id": 777005,
+    "position": "Attacking Midfield"
+   }
+  ]
+ },
+ {
+  "club_id": 237,
+  "name": "RCD Mallorca",
+  "league": "ES1",
+  "game_id": 4645984,
+  "date": "2026-05-23",
+  "xi": [
+   {
+    "player_id": 142021,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 142031,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 245744,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 251876,
+    "position": "Right-Back"
+   },
+   {
+    "player_id": 256267,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 277384,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 320271,
+    "position": "Left-Back"
+   },
+   {
+    "player_id": 335225,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 562742,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 657430,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 720038,
+    "position": "Attacking Midfield"
+   }
+  ]
+ },
+ {
+  "club_id": 244,
+  "name": "Olympique Marseille",
+  "league": "FR1",
+  "game_id": 4635309,
+  "date": "2026-05-17",
+  "xi": [
+   {
+    "player_id": 58864,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 167799,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 181778,
+    "position": "Left-Back"
+   },
+   {
+    "player_id": 229604,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 370846,
+    "position": "Right-Back"
+   },
+   {
+    "player_id": 418659,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 474800,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 532826,
+    "position": "Right Winger"
+   },
+   {
+    "player_id": 575998,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 653610,
+    "position": "Left Winger"
+   },
+   {
+    "player_id": 920470,
+    "position": "Defensive Midfield"
+   }
+  ]
+ },
+ {
+  "club_id": 252,
+  "name": "Genoa CFC",
+  "league": "IT1",
+  "game_id": 4621092,
+  "date": "2026-05-24",
+  "xi": [
+   {
+    "player_id": 136111,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 167491,
+    "position": "Right Midfield"
+   },
+   {
+    "player_id": 251878,
+    "position": "Left Midfield"
+   },
+   {
+    "player_id": 459665,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 487843,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 503871,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 566615,
+    "position": "Second Striker"
+   },
+   {
+    "player_id": 818448,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 890385,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 1082774,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 1191520,
+    "position": "Centre-Back"
+   }
+  ]
+ },
+ {
+  "club_id": 273,
+  "name": "Stade Rennais FC",
+  "league": "FR1",
+  "game_id": 4635309,
+  "date": "2026-05-17",
+  "xi": [
+   {
+    "player_id": 288225,
+    "position": "Left Winger"
+   },
+   {
+    "player_id": 320748,
+    "position": "Attacking Midfield"
+   },
+   {
+    "player_id": 324795,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 332889,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 461607,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 551505,
+    "position": "Right Winger"
+   },
+   {
+    "player_id": 557613,
+    "position": "Left-Back"
+   },
+   {
+    "player_id": 690799,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 979761,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 1134251,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 1176345,
+    "position": "Right-Back"
+   }
+  ]
+ },
+ {
+  "club_id": 276,
+  "name": "Hellas Verona",
+  "league": "IT1",
+  "game_id": 4621097,
+  "date": "2026-05-24",
+  "xi": [
+   {
+    "player_id": 170481,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 241923,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 268429,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 416386,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 422951,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 488785,
+    "position": "Left Midfield"
+   },
+   {
+    "player_id": 495839,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 540333,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 647280,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 860992,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 864306,
+    "position": "Right Midfield"
+   }
+  ]
+ },
+ {
+  "club_id": 281,
+  "name": "Manchester City",
+  "league": "GB1",
+  "game_id": 4626173,
+  "date": "2026-05-24",
+  "xi": [
+   {
+    "player_id": 177476,
+    "position": "Left-Back"
+   },
+   {
+    "player_id": 186590,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 241641,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 258004,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 406635,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 460939,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 466805,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 566799,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 583255,
+    "position": "Right Winger"
+   },
+   {
+    "player_id": 701057,
+    "position": "Right-Back"
+   },
+   {
+    "player_id": 743591,
+    "position": "Left Winger"
+   }
+  ]
+ },
+ {
+  "club_id": 289,
+  "name": "Sunderland AFC",
+  "league": "GB1",
+  "game_id": 4626175,
+  "date": "2026-05-24",
+  "xi": [
+   {
+    "player_id": 111455,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 240692,
+    "position": "Left-Back"
+   },
+   {
+    "player_id": 282939,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 348026,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 420210,
+    "position": "Right-Back"
+   },
+   {
+    "player_id": 473169,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 515544,
+    "position": "Right Midfield"
+   },
+   {
+    "player_id": 633992,
+    "position": "Attacking Midfield"
+   },
+   {
+    "player_id": 646991,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 727089,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 903611,
+    "position": "Left Winger"
+   }
+  ]
+ },
+ {
+  "club_id": 290,
+  "name": "AJ Auxerre",
+  "league": "FR1",
+  "game_id": 4635306,
+  "date": "2026-05-17",
+  "xi": [
+   {
+    "player_id": 170911,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 392767,
+    "position": "Left Winger"
+   },
+   {
+    "player_id": 395695,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 397171,
+    "position": "Left-Back"
+   },
+   {
+    "player_id": 538971,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 557612,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 569140,
+    "position": "Right Winger"
+   },
+   {
+    "player_id": 702441,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 743496,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 796865,
+    "position": "Right-Back"
+   },
+   {
+    "player_id": 1091353,
+    "position": "Centre-Back"
+   }
+  ]
+ },
+ {
+  "club_id": 331,
+  "name": "CA Osasuna",
+  "league": "ES1",
+  "game_id": 4645983,
+  "date": "2026-05-23",
+  "xi": [
+   {
+    "player_id": 46413,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 213670,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 248738,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 441170,
+    "position": "Right-Back"
+   },
+   {
+    "player_id": 448628,
+    "position": "Left-Back"
+   },
+   {
+    "player_id": 449796,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 541555,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 552425,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 555500,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 631002,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 634131,
+    "position": "Attacking Midfield"
+   }
+  ]
+ },
+ {
+  "club_id": 347,
+  "name": "FC Metz",
+  "league": "FR1",
+  "game_id": 4635307,
+  "date": "2026-05-17",
+  "xi": [
+   {
+    "player_id": 127160,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 156618,
+    "position": "Left-Back"
+   },
+   {
+    "player_id": 186233,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 190685,
+    "position": "Right-Back"
+   },
+   {
+    "player_id": 344892,
+    "position": "Right Winger"
+   },
+   {
+    "player_id": 542452,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 677057,
+    "position": "Left Winger"
+   },
+   {
+    "player_id": 991054,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 1111777,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 1178489,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 1297673,
+    "position": "Central Midfield"
+   }
+  ]
+ },
+ {
+  "club_id": 367,
+  "name": "Rayo Vallecano",
+  "league": "ES1",
+  "game_id": 4645979,
+  "date": "2026-05-23",
+  "xi": [
+   {
+    "player_id": 85295,
+    "position": "Right-Back"
+   },
+   {
+    "player_id": 257062,
+    "position": "Left Winger"
+   },
+   {
+    "player_id": 268670,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 311044,
+    "position": "Left-Back"
+   },
+   {
+    "player_id": 363057,
+    "position": "Attacking Midfield"
+   },
+   {
+    "player_id": 397676,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 451801,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 517753,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 560483,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 618813,
+    "position": "Right Winger"
+   },
+   {
+    "player_id": 1034853,
+    "position": "Centre-Back"
+   }
+  ]
+ },
+ {
+  "club_id": 368,
+  "name": "Sevilla FC",
+  "league": "ES1",
+  "game_id": 4645981,
+  "date": "2026-05-23",
+  "xi": [
+   {
+    "player_id": 40433,
+    "position": "Right Winger"
+   },
+   {
+    "player_id": 57500,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 73517,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 212723,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 385105,
+    "position": "Left-Back"
+   },
+   {
+    "player_id": 569384,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 639733,
+    "position": "Second Striker"
+   },
+   {
+    "player_id": 687609,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 711625,
+    "position": "Right-Back"
+   },
+   {
+    "player_id": 766583,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 1032280,
+    "position": "Left Winger"
+   }
+  ]
+ },
+ {
+  "club_id": 379,
+  "name": "West Ham United",
+  "league": "GB1",
+  "game_id": 4626177,
+  "date": "2026-05-24",
+  "xi": [
+   {
+    "player_id": 283628,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 314875,
+    "position": "Right Midfield"
+   },
+   {
+    "player_id": 341051,
+    "position": "Right-Back"
+   },
+   {
+    "player_id": 386047,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 400536,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 415912,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 474701,
+    "position": "Left Midfield"
+   },
+   {
+    "player_id": 522784,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 817665,
+    "position": "Attacking Midfield"
+   },
+   {
+    "player_id": 880245,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 1111589,
+    "position": "Left-Back"
+   }
+  ]
+ },
+ {
+  "club_id": 398,
+  "name": "Società Sportiva Lazio S.p.A.",
+  "league": "IT1",
+  "game_id": 4621085,
+  "date": "2026-05-17",
+  "xi": [
+   {
+    "player_id": 239802,
+    "position": "Right-Back"
+   },
+   {
+    "player_id": 334835,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 457736,
+    "position": "Left Winger"
+   },
+   {
+    "player_id": 470394,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 525704,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 535955,
+    "position": "Left-Back"
+   },
+   {
+    "player_id": 538079,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 550106,
+    "position": "Right Winger"
+   },
+   {
+    "player_id": 618341,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 626913,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 644408,
+    "position": "Centre-Back"
+   }
+  ]
+ },
+ {
+  "club_id": 399,
+  "name": "Leeds United",
+  "league": "GB1",
+  "game_id": 4626177,
+  "date": "2026-05-24",
+  "xi": [
+   {
+    "player_id": 99397,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 297212,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 306024,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 314288,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 371851,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 392771,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 393323,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 410708,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 413220,
+    "position": "Left Midfield"
+   },
+   {
+    "player_id": 465717,
+    "position": "Right Midfield"
+   },
+   {
+    "player_id": 489359,
+    "position": "Central Midfield"
+   }
+  ]
+ },
+ {
+  "club_id": 405,
+  "name": "Aston Villa",
+  "league": "GB1",
+  "game_id": 4626173,
+  "date": "2026-05-24",
+  "xi": [
+   {
+    "player_id": 124884,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 131978,
+    "position": "Attacking Midfield"
+   },
+   {
+    "player_id": 184573,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 253677,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 321247,
+    "position": "Left Winger"
+   },
+   {
+    "player_id": 324358,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 387626,
+    "position": "Right Winger"
+   },
+   {
+    "player_id": 447661,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 485585,
+    "position": "Left-Back"
+   },
+   {
+    "player_id": 645686,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 1063329,
+    "position": "Right-Back"
+   }
+  ]
+ },
+ {
+  "club_id": 410,
+  "name": "Udinese Calcio",
+  "league": "IT1",
+  "game_id": 4621094,
+  "date": "2026-05-24",
+  "xi": [
+   {
+    "player_id": 81512,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 222855,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 272812,
+    "position": "Right Midfield"
+   },
+   {
+    "player_id": 340353,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 377243,
+    "position": "Attacking Midfield"
+   },
+   {
+    "player_id": 412660,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 463665,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 633530,
+    "position": "Left Midfield"
+   },
+   {
+    "player_id": 698259,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 855308,
+    "position": "Attacking Midfield"
+   },
+   {
+    "player_id": 924857,
+    "position": "Central Midfield"
+   }
+  ]
+ },
+ {
+  "club_id": 415,
+  "name": "FC Toulouse",
+  "league": "FR1",
+  "game_id": 4635296,
+  "date": "2026-05-10",
+  "xi": [
+   {
+    "player_id": 283227,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 429259,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 463613,
+    "position": "Left Winger"
+   },
+   {
+    "player_id": 467632,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 476836,
+    "position": "Right Midfield"
+   },
+   {
+    "player_id": 597659,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 683625,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 912902,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 989574,
+    "position": "Right Winger"
+   },
+   {
+    "player_id": 1191444,
+    "position": "Left Midfield"
+   },
+   {
+    "player_id": 1200427,
+    "position": "Central Midfield"
+   }
+  ]
+ },
+ {
+  "club_id": 416,
+  "name": "Torino FC",
+  "league": "IT1",
+  "game_id": 4621096,
+  "date": "2026-05-24",
+  "xi": [
+   {
+    "player_id": 73794,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 163048,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 282388,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 293200,
+    "position": "Attacking Midfield"
+   },
+   {
+    "player_id": 342877,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 435228,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 583404,
+    "position": "Right Midfield"
+   },
+   {
+    "player_id": 588426,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 646747,
+    "position": "Left Midfield"
+   },
+   {
+    "player_id": 743091,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 798929,
+    "position": "Central Midfield"
+   }
+  ]
+ },
+ {
+  "club_id": 417,
+  "name": "OGC Nice",
+  "league": "FR1",
+  "game_id": 4635307,
+  "date": "2026-05-17",
+  "xi": [
+   {
+    "player_id": 16136,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 174094,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 175639,
+    "position": "Right Midfield"
+   },
+   {
+    "player_id": 211474,
+    "position": "Left Midfield"
+   },
+   {
+    "player_id": 448632,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 569389,
+    "position": "Attacking Midfield"
+   },
+   {
+    "player_id": 569845,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 659542,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 891998,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 1097113,
+    "position": "Attacking Midfield"
+   },
+   {
+    "player_id": 1113451,
+    "position": "Centre-Back"
+   }
+  ]
+ },
+ {
+  "club_id": 418,
+  "name": "Real Madrid",
+  "league": "ES1",
+  "game_id": 4645985,
+  "date": "2026-05-23",
+  "xi": [
+   {
+    "player_id": 59016,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 108390,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 138927,
+    "position": "Right-Back"
+   },
+   {
+    "player_id": 342229,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 369081,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 581678,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 811778,
+    "position": "Left-Back"
+   },
+   {
+    "player_id": 935230,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 935245,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 1057316,
+    "position": "Right Winger"
+   },
+   {
+    "player_id": 1375227,
+    "position": "Left Midfield"
+   }
+  ]
+ },
+ {
+  "club_id": 430,
+  "name": "ACF Fiorentina",
+  "league": "IT1",
+  "game_id": 4621090,
+  "date": "2026-05-22",
+  "xi": [
+   {
+    "player_id": 162959,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 273132,
+    "position": "Left-Back"
+   },
+   {
+    "player_id": 305947,
+    "position": "Left Winger"
+   },
+   {
+    "player_id": 308279,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 401529,
+    "position": "Right-Back"
+   },
+   {
+    "player_id": 417346,
+    "position": "Right Winger"
+   },
+   {
+    "player_id": 432092,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 459128,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 471936,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 633668,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 746712,
+    "position": "Centre-Back"
+   }
+  ]
+ },
+ {
+  "club_id": 506,
+  "name": "Juventus FC",
+  "league": "IT1",
+  "game_id": 4621096,
+  "date": "2026-05-24",
+  "xi": [
+   {
+    "player_id": 110923,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 216569,
+    "position": "Left Winger"
+   },
+   {
+    "player_id": 265088,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 332697,
+    "position": "Right Midfield"
+   },
+   {
+    "player_id": 357498,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 459658,
+    "position": "Left Midfield"
+   },
+   {
+    "player_id": 463618,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 480116,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 487474,
+    "position": "Right Winger"
+   },
+   {
+    "player_id": 509022,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 585949,
+    "position": "Centre-Back"
+   }
+  ]
+ },
+ {
+  "club_id": 533,
+  "name": "TSG 1899 Hoffenheim",
+  "league": "L1",
+  "game_id": 4634554,
+  "date": "2026-05-16",
+  "xi": [
+   {
+    "player_id": 46580,
+    "position": "Right Winger"
+   },
+   {
+    "player_id": 55089,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 157672,
+    "position": "Right-Back"
+   },
+   {
+    "player_id": 361260,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 364258,
+    "position": "Left-Back"
+   },
+   {
+    "player_id": 412953,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 524290,
+    "position": "Second Striker"
+   },
+   {
+    "player_id": 553285,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 579459,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 667457,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 1067904,
+    "position": "Left Winger"
+   }
+  ]
+ },
+ {
+  "club_id": 543,
+  "name": "Wolverhampton Wanderers",
+  "league": "GB1",
+  "game_id": 4626169,
+  "date": "2026-05-24",
+  "xi": [
+   {
+    "player_id": 249994,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 250426,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 292246,
+    "position": "Attacking Midfield"
+   },
+   {
+    "player_id": 345911,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 392770,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 438001,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 661427,
+    "position": "Left Midfield"
+   },
+   {
+    "player_id": 667121,
+    "position": "Right Midfield"
+   },
+   {
+    "player_id": 716276,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 800176,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 1230661,
+    "position": "Attacking Midfield"
+   }
+  ]
+ },
+ {
+  "club_id": 583,
+  "name": "Paris Saint-Germain",
+  "league": "FR1",
+  "game_id": 4635308,
+  "date": "2026-05-17",
+  "xi": [
+   {
+    "player_id": 181767,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 288230,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 318470,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 350219,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 487469,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 502670,
+    "position": "Left Winger"
+   },
+   {
+    "player_id": 659089,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 708265,
+    "position": "Right Winger"
+   },
+   {
+    "player_id": 810092,
+    "position": "Right-Back"
+   },
+   {
+    "player_id": 872171,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 1314562,
+    "position": "Left-Back"
+   }
+  ]
+ },
+ {
+  "club_id": 621,
+  "name": "Athletic Bilbao",
+  "league": "ES1",
+  "game_id": 4645985,
+  "date": "2026-05-23",
+  "xi": [
+   {
+    "player_id": 126751,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 255488,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 255508,
+    "position": "Right Winger"
+   },
+   {
+    "player_id": 340205,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 524000,
+    "position": "Right-Back"
+   },
+   {
+    "player_id": 563137,
+    "position": "Left Winger"
+   },
+   {
+    "player_id": 591916,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 710671,
+    "position": "Left-Back"
+   },
+   {
+    "player_id": 834483,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 834752,
+    "position": "Attacking Midfield"
+   },
+   {
+    "player_id": 938729,
+    "position": "Central Midfield"
+   }
+  ]
+ },
+ {
+  "club_id": 631,
+  "name": "Chelsea FC",
+  "league": "GB1",
+  "game_id": 4626175,
+  "date": "2026-05-24",
+  "xi": [
+   {
+    "player_id": 284857,
+    "position": "Left Midfield"
+   },
+   {
+    "player_id": 403151,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 475411,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 487465,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 568177,
+    "position": "Attacking Midfield"
+   },
+   {
+    "player_id": 614258,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 620322,
+    "position": "Right Midfield"
+   },
+   {
+    "player_id": 626724,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 648195,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 687626,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 904802,
+    "position": "Centre-Back"
+   }
+  ]
+ },
+ {
+  "club_id": 667,
+  "name": "RC Strasbourg Alsace",
+  "league": "FR1",
+  "game_id": 4635310,
+  "date": "2026-05-17",
+  "xi": [
+   {
+    "player_id": 579928,
+    "position": "Attacking Midfield"
+   },
+   {
+    "player_id": 621993,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 655006,
+    "position": "Right Winger"
+   },
+   {
+    "player_id": 660867,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 711980,
+    "position": "Right-Back"
+   },
+   {
+    "player_id": 786436,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 834397,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 849410,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 991487,
+    "position": "Left-Back"
+   },
+   {
+    "player_id": 992686,
+    "position": "Left Winger"
+   },
+   {
+    "player_id": 1130514,
+    "position": "Central Midfield"
+   }
+  ]
+ },
+ {
+  "club_id": 681,
+  "name": "Real Sociedad",
+  "league": "ES1",
+  "game_id": 4645982,
+  "date": "2026-05-23",
+  "xi": [
+   {
+    "player_id": 355628,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 366930,
+    "position": "Left-Back"
+   },
+   {
+    "player_id": 372246,
+    "position": "Attacking Midfield"
+   },
+   {
+    "player_id": 378293,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 502722,
+    "position": "Right Winger"
+   },
+   {
+    "player_id": 625657,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 634431,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 660438,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 661145,
+    "position": "Right-Back"
+   },
+   {
+    "player_id": 964190,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 1105810,
+    "position": "Left Winger"
+   }
+  ]
+ },
+ {
+  "club_id": 703,
+  "name": "Nottingham Forest",
+  "league": "GB1",
+  "game_id": 4626174,
+  "date": "2026-05-24",
+  "xi": [
+   {
+    "player_id": 108725,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 127202,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 375885,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 413507,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 429014,
+    "position": "Left Winger"
+   },
+   {
+    "player_id": 432164,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 503680,
+    "position": "Left-Back"
+   },
+   {
+    "player_id": 567576,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 673492,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 741238,
+    "position": "Right Winger"
+   },
+   {
+    "player_id": 984096,
+    "position": "Right-Back"
+   }
+  ]
+ },
+ {
+  "club_id": 714,
+  "name": "RCD Espanyol Barcelona",
+  "league": "ES1",
+  "game_id": 4645982,
+  "date": "2026-05-23",
+  "xi": [
+   {
+    "player_id": 102423,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 357884,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 506248,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 625651,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 628487,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 628498,
+    "position": "Right Winger"
+   },
+   {
+    "player_id": 705813,
+    "position": "Right-Back"
+   },
+   {
+    "player_id": 709372,
+    "position": "Left-Back"
+   },
+   {
+    "player_id": 720518,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 783396,
+    "position": "Attacking Midfield"
+   },
+   {
+    "player_id": 834744,
+    "position": "Left Winger"
+   }
+  ]
+ },
+ {
+  "club_id": 738,
+  "name": "Le Havre AC",
+  "league": "FR1",
+  "game_id": 4635304,
+  "date": "2026-05-17",
+  "xi": [
+   {
+    "player_id": 164904,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 182201,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 232271,
+    "position": "Attacking Midfield"
+   },
+   {
+    "player_id": 249636,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 568698,
+    "position": "Left Winger"
+   },
+   {
+    "player_id": 639712,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 662242,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 667967,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 768380,
+    "position": "Right-Back"
+   },
+   {
+    "player_id": 798925,
+    "position": "Right Midfield"
+   },
+   {
+    "player_id": 1119881,
+    "position": "Left-Back"
+   }
+  ]
+ },
+ {
+  "club_id": 762,
+  "name": "Newcastle United",
+  "league": "GB1",
+  "game_id": 4626171,
+  "date": "2026-05-24",
+  "xi": [
+   {
+    "player_id": 134270,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 192080,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 199527,
+    "position": "Right Midfield"
+   },
+   {
+    "player_id": 340329,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 361093,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 455661,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 503749,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 520624,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 521964,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 609556,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 670858,
+    "position": "Left Midfield"
+   }
+  ]
+ },
+ {
+  "club_id": 800,
+  "name": "Atalanta BC",
+  "league": "IT1",
+  "game_id": 4621090,
+  "date": "2026-05-22",
+  "xi": [
+   {
+    "player_id": 133179,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 199976,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 205938,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 357992,
+    "position": "Right Midfield"
+   },
+   {
+    "player_id": 405885,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 503075,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 503991,
+    "position": "Left Midfield"
+   },
+   {
+    "player_id": 528833,
+    "position": "Attacking Midfield"
+   },
+   {
+    "player_id": 571604,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 746695,
+    "position": "Attacking Midfield"
+   },
+   {
+    "player_id": 1077175,
+    "position": "Centre-Back"
+   }
+  ]
+ },
+ {
+  "club_id": 826,
+  "name": "RC Lens",
+  "league": "FR1",
+  "game_id": 4635311,
+  "date": "2026-05-17",
+  "xi": [
+   {
+    "player_id": 60543,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 181380,
+    "position": "Left Midfield"
+   },
+   {
+    "player_id": 182916,
+    "position": "Second Striker"
+   },
+   {
+    "player_id": 184892,
+    "position": "Attacking Midfield"
+   },
+   {
+    "player_id": 344596,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 354726,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 402008,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 631927,
+    "position": "Right Midfield"
+   },
+   {
+    "player_id": 819566,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 986291,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 1186789,
+    "position": "Centre-Back"
+   }
+  ]
+ },
+ {
+  "club_id": 873,
+  "name": "Crystal Palace",
+  "league": "GB1",
+  "game_id": 4626170,
+  "date": "2026-05-24",
+  "xi": [
+   {
+    "player_id": 85177,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 207014,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 258919,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 262980,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 356141,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 410225,
+    "position": "Second Striker"
+   },
+   {
+    "player_id": 429983,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 493003,
+    "position": "Right Midfield"
+   },
+   {
+    "player_id": 689637,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 747009,
+    "position": "Attacking Midfield"
+   },
+   {
+    "player_id": 1047257,
+    "position": "Left Midfield"
+   }
+  ]
+ },
+ {
+  "club_id": 931,
+  "name": "Fulham FC",
+  "league": "GB1",
+  "game_id": 4626171,
+  "date": "2026-05-24",
+  "xi": [
+   {
+    "player_id": 72476,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 242631,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 262226,
+    "position": "Right-Back"
+   },
+   {
+    "player_id": 272622,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 333014,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 349701,
+    "position": "Left-Back"
+   },
+   {
+    "player_id": 392765,
+    "position": "Attacking Midfield"
+   },
+   {
+    "player_id": 461883,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 661207,
+    "position": "Right Winger"
+   },
+   {
+    "player_id": 735571,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 900195,
+    "position": "Left Winger"
+   }
+  ]
+ },
+ {
+  "club_id": 940,
+  "name": "Celta de Vigo",
+  "league": "ES1",
+  "game_id": 4645981,
+  "date": "2026-05-23",
+  "xi": [
+   {
+    "player_id": 72047,
+    "position": "Right Winger"
+   },
+   {
+    "player_id": 112515,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 278359,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 303657,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 545647,
+    "position": "Left-Back"
+   },
+   {
+    "player_id": 617074,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 652331,
+    "position": "Right-Back"
+   },
+   {
+    "player_id": 764859,
+    "position": "Left Winger"
+   },
+   {
+    "player_id": 939374,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 1064471,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 1076815,
+    "position": "Centre-Back"
+   }
+  ]
+ },
+ {
+  "club_id": 985,
+  "name": "Manchester United",
+  "league": "GB1",
+  "game_id": 4626168,
+  "date": "2026-05-24",
+  "xi": [
+   {
+    "player_id": 177907,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 183288,
+    "position": "Left-Back"
+   },
+   {
+    "player_id": 240306,
+    "position": "Attacking Midfield"
+   },
+   {
+    "player_id": 340456,
+    "position": "Right-Back"
+   },
+   {
+    "player_id": 346483,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 413039,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 480762,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 503883,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 536835,
+    "position": "Right Winger"
+   },
+   {
+    "player_id": 820374,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 926952,
+    "position": "Left Winger"
+   }
+  ]
+ },
+ {
+  "club_id": 989,
+  "name": "AFC Bournemouth",
+  "league": "GB1",
+  "game_id": 4626174,
+  "date": "2026-05-24",
+  "xi": [
+   {
+    "player_id": 61841,
+    "position": "Right-Back"
+   },
+   {
+    "player_id": 332705,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 399434,
+    "position": "Left Winger"
+   },
+   {
+    "player_id": 465555,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 469781,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 611793,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 654539,
+    "position": "Left-Back"
+   },
+   {
+    "player_id": 711337,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 955357,
+    "position": "Attacking Midfield"
+   },
+   {
+    "player_id": 998101,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 1012564,
+    "position": "Right Winger"
+   }
+  ]
+ },
+ {
+  "club_id": 995,
+  "name": "FC Nantes",
+  "league": "FR1",
+  "game_id": 4635297,
+  "date": "2026-05-08",
+  "xi": [
+   {
+    "player_id": 60561,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 169511,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 354352,
+    "position": "Left-Back"
+   },
+   {
+    "player_id": 358143,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 372712,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 485965,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 531949,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 585973,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 659543,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 911328,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 944355,
+    "position": "Right-Back"
+   }
+  ]
+ },
+ {
+  "club_id": 1005,
+  "name": "US Lecce",
+  "league": "IT1",
+  "game_id": 4621092,
+  "date": "2026-05-24",
+  "xi": [
+   {
+    "player_id": 238537,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 386552,
+    "position": "Attacking Midfield"
+   },
+   {
+    "player_id": 392516,
+    "position": "Left-Back"
+   },
+   {
+    "player_id": 442703,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 521407,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 545538,
+    "position": "Left Winger"
+   },
+   {
+    "player_id": 604113,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 674806,
+    "position": "Right Winger"
+   },
+   {
+    "player_id": 728485,
+    "position": "Right-Back"
+   },
+   {
+    "player_id": 980575,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 1112449,
+    "position": "Centre-Back"
+   }
+  ]
+ },
+ {
+  "club_id": 1025,
+  "name": "Bologna Football Club 1909",
+  "league": "IT1",
+  "game_id": 4621088,
+  "date": "2026-05-23",
+  "xi": [
+   {
+    "player_id": 33571,
+    "position": "Right-Back"
+   },
+   {
+    "player_id": 80894,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 148252,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 197300,
+    "position": "Right Winger"
+   },
+   {
+    "player_id": 341227,
+    "position": "Left-Back"
+   },
+   {
+    "player_id": 392538,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 413565,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 428563,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 672381,
+    "position": "Left Winger"
+   },
+   {
+    "player_id": 849520,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 1129198,
+    "position": "Centre-Back"
+   }
+  ]
+ },
+ {
+  "club_id": 1041,
+  "name": "Olympique Lyon",
+  "league": "FR1",
+  "game_id": 4635311,
+  "date": "2026-05-17",
+  "xi": [
+   {
+    "player_id": 187718,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 190393,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 285845,
+    "position": "Right-Back"
+   },
+   {
+    "player_id": 289592,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 291200,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 316884,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 500053,
+    "position": "Attacking Midfield"
+   },
+   {
+    "player_id": 578421,
+    "position": "Left-Back"
+   },
+   {
+    "player_id": 646402,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 952282,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 971570,
+    "position": "Centre-Forward"
+   }
+  ]
+ },
+ {
+  "club_id": 1047,
+  "name": "Como 1907",
+  "league": "IT1",
+  "game_id": 4621089,
+  "date": "2026-05-24",
+  "xi": [
+   {
+    "player_id": 160938,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 207917,
+    "position": "Left-Back"
+   },
+   {
+    "player_id": 290537,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 495667,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 523318,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 571271,
+    "position": "Right-Back"
+   },
+   {
+    "player_id": 580451,
+    "position": "Attacking Midfield"
+   },
+   {
+    "player_id": 668547,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 948278,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 1061282,
+    "position": "Right Winger"
+   },
+   {
+    "player_id": 1190411,
+    "position": "Left Winger"
+   }
+  ]
+ },
+ {
+  "club_id": 1049,
+  "name": "Valencia CF",
+  "league": "ES1",
+  "game_id": 4645987,
+  "date": "2026-05-23",
+  "xi": [
+   {
+    "player_id": 165467,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 278837,
+    "position": "Right Winger"
+   },
+   {
+    "player_id": 328480,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 338285,
+    "position": "Right-Back"
+   },
+   {
+    "player_id": 342385,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 394236,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 573775,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 617081,
+    "position": "Left Winger"
+   },
+   {
+    "player_id": 623024,
+    "position": "Left-Back"
+   },
+   {
+    "player_id": 707274,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 834764,
+    "position": "Attacking Midfield"
+   }
+  ]
+ },
+ {
+  "club_id": 1050,
+  "name": "Villarreal CF",
+  "league": "ES1",
+  "game_id": 4645986,
+  "date": "2026-05-24",
+  "xi": [
+   {
+    "player_id": 59561,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 246968,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 343052,
+    "position": "Right Winger"
+   },
+   {
+    "player_id": 356197,
+    "position": "Left-Back"
+   },
+   {
+    "player_id": 466783,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 485963,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 662261,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 729814,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 733576,
+    "position": "Left Winger"
+   },
+   {
+    "player_id": 953901,
+    "position": "Right-Back"
+   },
+   {
+    "player_id": 1061336,
+    "position": "Centre-Back"
+   }
+  ]
+ },
+ {
+  "club_id": 1082,
+  "name": "LOSC Lille",
+  "league": "FR1",
+  "game_id": 4635306,
+  "date": "2026-05-17",
+  "xi": [
+   {
+    "player_id": 80293,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 84301,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 245537,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 318523,
+    "position": "Left-Back"
+   },
+   {
+    "player_id": 361256,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 479648,
+    "position": "Left Winger"
+   },
+   {
+    "player_id": 548254,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 652275,
+    "position": "Attacking Midfield"
+   },
+   {
+    "player_id": 724129,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 1016015,
+    "position": "Right Midfield"
+   },
+   {
+    "player_id": 1097139,
+    "position": "Right-Back"
+   }
+  ]
+ },
+ {
+  "club_id": 1108,
+  "name": "Deportivo Alavés",
+  "league": "ES1",
+  "game_id": 4645979,
+  "date": "2026-05-23",
+  "xi": [
+   {
+    "player_id": 289257,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 298197,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 302371,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 334222,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 495621,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 533568,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 581326,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 591957,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 718034,
+    "position": "Left Winger"
+   },
+   {
+    "player_id": 785353,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 1124136,
+    "position": "Right Winger"
+   }
+  ]
+ },
+ {
+  "club_id": 1132,
+  "name": "Burnley FC",
+  "league": "GB1",
+  "game_id": 4626169,
+  "date": "2026-05-24",
+  "xi": [
+   {
+    "player_id": 95424,
+    "position": "Right-Back"
+   },
+   {
+    "player_id": 342046,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 357162,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 411537,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 607224,
+    "position": "Attacking Midfield"
+   },
+   {
+    "player_id": 607226,
+    "position": "Right Midfield"
+   },
+   {
+    "player_id": 612517,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 684210,
+    "position": "Left Midfield"
+   },
+   {
+    "player_id": 711999,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 829299,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 927768,
+    "position": "Left-Back"
+   }
+  ]
+ },
+ {
+  "club_id": 1148,
+  "name": "Brentford FC",
+  "league": "GB1",
+  "game_id": 4626172,
+  "date": "2026-05-24",
+  "xi": [
+   {
+    "player_id": 61651,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 270171,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 319859,
+    "position": "Attacking Midfield"
+   },
+   {
+    "player_id": 340918,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 469050,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 473050,
+    "position": "Left Winger"
+   },
+   {
+    "player_id": 541231,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 644401,
+    "position": "Left-Back"
+   },
+   {
+    "player_id": 739443,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 823231,
+    "position": "Right Winger"
+   },
+   {
+    "player_id": 823486,
+    "position": "Right-Back"
+   }
+  ]
+ },
+ {
+  "club_id": 1158,
+  "name": "FC Lorient",
+  "league": "FR1",
+  "game_id": 4635304,
+  "date": "2026-05-17",
+  "xi": [
+   {
+    "player_id": 147051,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 238626,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 322305,
+    "position": "Attacking Midfield"
+   },
+   {
+    "player_id": 496706,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 646829,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 691958,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 810411,
+    "position": "Attacking Midfield"
+   },
+   {
+    "player_id": 816308,
+    "position": "Right Midfield"
+   },
+   {
+    "player_id": 822458,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 1088199,
+    "position": "Left Midfield"
+   },
+   {
+    "player_id": 1182738,
+    "position": "Centre-Back"
+   }
+  ]
+ },
+ {
+  "club_id": 1237,
+  "name": "Brighton & Hove Albion",
+  "league": "GB1",
+  "game_id": 4626168,
+  "date": "2026-05-24",
+  "xi": [
+   {
+    "player_id": 3333,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 67063,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 82873,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 148153,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 369316,
+    "position": "Left-Back"
+   },
+   {
+    "player_id": 415381,
+    "position": "Right-Back"
+   },
+   {
+    "player_id": 429915,
+    "position": "Left Winger"
+   },
+   {
+    "player_id": 565093,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 576314,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 867688,
+    "position": "Attacking Midfield"
+   },
+   {
+    "player_id": 996897,
+    "position": "Right Winger"
+   }
+  ]
+ },
+ {
+  "club_id": 1390,
+  "name": "Cagliari Calcio",
+  "league": "IT1",
+  "game_id": 4621093,
+  "date": "2026-05-24",
+  "xi": [
+   {
+    "player_id": 235931,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 289446,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 358008,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 392569,
+    "position": "Right Midfield"
+   },
+   {
+    "player_id": 406151,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 421873,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 459988,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 538918,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 564305,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 568333,
+    "position": "Left Midfield"
+   },
+   {
+    "player_id": 1228231,
+    "position": "Centre-Back"
+   }
+  ]
+ },
+ {
+  "club_id": 1420,
+  "name": "Angers SCO",
+  "league": "FR1",
+  "game_id": 4635305,
+  "date": "2026-05-17",
+  "xi": [
+   {
+    "player_id": 62351,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 111811,
+    "position": "Left Midfield"
+   },
+   {
+    "player_id": 138055,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 192492,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 203938,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 214532,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 415383,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 525140,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 804711,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 829874,
+    "position": "Right Midfield"
+   },
+   {
+    "player_id": 851220,
+    "position": "Centre-Forward"
+   }
+  ]
+ },
+ {
+  "club_id": 1531,
+  "name": "Elche CF",
+  "league": "ES1",
+  "game_id": 4645988,
+  "date": "2026-05-23",
+  "xi": [
+   {
+    "player_id": 144128,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 203043,
+    "position": "Left-Back"
+   },
+   {
+    "player_id": 217144,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 339816,
+    "position": "Right Winger"
+   },
+   {
+    "player_id": 398163,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 452483,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 495625,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 531404,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 548188,
+    "position": "Left Winger"
+   },
+   {
+    "player_id": 948275,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 962125,
+    "position": "Right-Back"
+   }
+  ]
+ },
+ {
+  "club_id": 2036,
+  "name": "1. Fußballclub Heidenheim 1846",
+  "league": "L1",
+  "game_id": 4634557,
+  "date": "2026-05-16",
+  "xi": [
+   {
+    "player_id": 117478,
+    "position": "Right-Back"
+   },
+   {
+    "player_id": 133731,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 187097,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 192169,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 251302,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 471055,
+    "position": "Second Striker"
+   },
+   {
+    "player_id": 581357,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 645774,
+    "position": "Right Winger"
+   },
+   {
+    "player_id": 744728,
+    "position": "Left Winger"
+   },
+   {
+    "player_id": 806948,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 829838,
+    "position": "Left-Back"
+   }
+  ]
+ },
+ {
+  "club_id": 2239,
+  "name": "US Cremonese",
+  "league": "IT1",
+  "game_id": 4621089,
+  "date": "2026-05-24",
+  "xi": [
+   {
+    "player_id": 160986,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 197473,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 197838,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 226524,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 241527,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 256339,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 278531,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 324377,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 336960,
+    "position": "Left Midfield"
+   },
+   {
+    "player_id": 433584,
+    "position": "Right Midfield"
+   },
+   {
+    "player_id": 631007,
+    "position": "Centre-Back"
+   }
+  ]
+ },
+ {
+  "club_id": 2497,
+  "name": "Real Oviedo",
+  "league": "ES1",
+  "game_id": 4645984,
+  "date": "2026-05-23",
+  "xi": [
+   {
+    "player_id": 15799,
+    "position": "Attacking Midfield"
+   },
+   {
+    "player_id": 216870,
+    "position": "Right-Back"
+   },
+   {
+    "player_id": 286384,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 326416,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 395122,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 462070,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 525438,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 593412,
+    "position": "Right Winger"
+   },
+   {
+    "player_id": 603696,
+    "position": "Left Winger"
+   },
+   {
+    "player_id": 709380,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 929899,
+    "position": "Left-Back"
+   }
+  ]
+ },
+ {
+  "club_id": 3368,
+  "name": "Levante UD",
+  "league": "ES1",
+  "game_id": 4645980,
+  "date": "2026-05-23",
+  "xi": [
+   {
+    "player_id": 128969,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 129674,
+    "position": "Right-Back"
+   },
+   {
+    "player_id": 341263,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 526050,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 568835,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 618809,
+    "position": "Left-Back"
+   },
+   {
+    "player_id": 625660,
+    "position": "Attacking Midfield"
+   },
+   {
+    "player_id": 628886,
+    "position": "Left Winger"
+   },
+   {
+    "player_id": 1063338,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 1063340,
+    "position": "Right Winger"
+   },
+   {
+    "player_id": 1144700,
+    "position": "Centre-Back"
+   }
+  ]
+ },
+ {
+  "club_id": 3709,
+  "name": "Getafe CF",
+  "league": "ES1",
+  "game_id": 4645983,
+  "date": "2026-05-23",
+  "xi": [
+   {
+    "player_id": 111508,
+    "position": "Right-Back"
+   },
+   {
+    "player_id": 226012,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 257376,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 281989,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 290249,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 390688,
+    "position": "Left-Back"
+   },
+   {
+    "player_id": 559979,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 741142,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 844516,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 948273,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 1061122,
+    "position": "Centre-Forward"
+   }
+  ]
+ },
+ {
+  "club_id": 3911,
+  "name": "Stade Brestois 29",
+  "league": "FR1",
+  "game_id": 4635305,
+  "date": "2026-05-17",
+  "xi": [
+   {
+    "player_id": 174196,
+    "position": "Right-Back"
+   },
+   {
+    "player_id": 250779,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 283994,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 353399,
+    "position": "Right Winger"
+   },
+   {
+    "player_id": 353948,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 525155,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 671590,
+    "position": "Left-Back"
+   },
+   {
+    "player_id": 671594,
+    "position": "Attacking Midfield"
+   },
+   {
+    "player_id": 979551,
+    "position": "Left Winger"
+   },
+   {
+    "player_id": 1166473,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 1200289,
+    "position": "Defensive Midfield"
+   }
+  ]
+ },
+ {
+  "club_id": 4172,
+  "name": "Pisa Sporting Club",
+  "league": "IT1",
+  "game_id": 4621084,
+  "date": "2026-05-17",
+  "xi": [
+   {
+    "player_id": 149525,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 237658,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 240897,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 279823,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 317057,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 348601,
+    "position": "Right Midfield"
+   },
+   {
+    "player_id": 358003,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 464195,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 543822,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 705063,
+    "position": "Left Midfield"
+   },
+   {
+    "player_id": 969192,
+    "position": "Central Midfield"
+   }
+  ]
+ },
+ {
+  "club_id": 6195,
+  "name": "SSC Napoli",
+  "league": "IT1",
+  "game_id": 4621094,
+  "date": "2026-05-24",
+  "xi": [
+   {
+    "player_id": 165895,
+    "position": "Right Midfield"
+   },
+   {
+    "player_id": 169880,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 192735,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 240414,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 257732,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 315969,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 376514,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 400489,
+    "position": "Right Winger"
+   },
+   {
+    "player_id": 525299,
+    "position": "Left Midfield"
+   },
+   {
+    "player_id": 610442,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 830365,
+    "position": "Left Winger"
+   }
+  ]
+ },
+ {
+  "club_id": 6574,
+  "name": "US Sassuolo",
+  "league": "IT1",
+  "game_id": 4621095,
+  "date": "2026-05-24",
+  "xi": [
+   {
+    "player_id": 177843,
+    "position": "Right Winger"
+   },
+   {
+    "player_id": 192616,
+    "position": "Left-Back"
+   },
+   {
+    "player_id": 315865,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 543666,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 546926,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 564785,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 579930,
+    "position": "Left Winger"
+   },
+   {
+    "player_id": 592975,
+    "position": "Right-Back"
+   },
+   {
+    "player_id": 724106,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 921655,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 984373,
+    "position": "Centre-Back"
+   }
+  ]
+ },
+ {
+  "club_id": 10004,
+  "name": "Paris FC",
+  "league": "FR1",
+  "game_id": 4635308,
+  "date": "2026-05-17",
+  "xi": [
+   {
+    "player_id": 45672,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 274862,
+    "position": "Left Winger"
+   },
+   {
+    "player_id": 324690,
+    "position": "Right Winger"
+   },
+   {
+    "player_id": 377393,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 414908,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 463620,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 660860,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 668167,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 818495,
+    "position": "Left-Back"
+   },
+   {
+    "player_id": 973949,
+    "position": "Right-Back"
+   },
+   {
+    "player_id": 1241211,
+    "position": "Central Midfield"
+   }
+  ]
+ },
+ {
+  "club_id": 12321,
+  "name": "Girona FC",
+  "league": "ES1",
+  "game_id": 4645988,
+  "date": "2026-05-23",
+  "xi": [
+   {
+    "player_id": 35047,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 129444,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 193098,
+    "position": "Left-Back"
+   },
+   {
+    "player_id": 195488,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 264372,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 341278,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 537382,
+    "position": "Right Winger"
+   },
+   {
+    "player_id": 593482,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 826224,
+    "position": "Right-Back"
+   },
+   {
+    "player_id": 895326,
+    "position": "Left Winger"
+   },
+   {
+    "player_id": 1005575,
+    "position": "Centre-Back"
+   }
+  ]
+ },
+ {
+  "club_id": 23826,
+  "name": "RB Leipzig",
+  "league": "L1",
+  "game_id": 4634552,
+  "date": "2026-05-16",
+  "xi": [
+   {
+    "player_id": 57071,
+    "position": "Goalkeeper"
+   },
+   {
+    "player_id": 93740,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 202591,
+    "position": "Right-Back"
+   },
+   {
+    "player_id": 324278,
+    "position": "Attacking Midfield"
+   },
+   {
+    "player_id": 404950,
+    "position": "Defensive Midfield"
+   },
+   {
+    "player_id": 618472,
+    "position": "Centre-Back"
+   },
+   {
+    "player_id": 700106,
+    "position": "Right Winger"
+   },
+   {
+    "player_id": 807386,
+    "position": "Centre-Forward"
+   },
+   {
+    "player_id": 810649,
+    "position": "Left-Back"
+   },
+   {
+    "player_id": 897424,
+    "position": "Central Midfield"
+   },
+   {
+    "player_id": 1390649,
+    "position": "Left Winger"
+   }
+  ]
+ }
+]
